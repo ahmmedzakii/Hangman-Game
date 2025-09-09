@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hangman Game</title>
+    <!-- Start Links -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400..700;1,400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/main.css" />
+    <!-- End Links -->
+  </head>
+  <body>
+    <div class="control-buttons">
+      <span>Start Game</span>
+    </div>
+    <div class="stars"></div>
+    <div class="control-buttonsover">
+      <span>Game Over U lose</span>
+    </div>
+
+    <!-- Win -->
+    <div class="control-buttonswin">
+      <span>You Win</span>
+    </div>
+    <div class="container">
+      <div class="game-info">
+        <div class="game-name">
+          <span>H</span>angman <br />Hello: <span class="named"></span>
+        </div>
+        <div class="catigory">Cont: <span class="sp"></span></div>
+      </div>
+      <div class="letters-guess"></div>
+      <div class="row">
+        <div class="hangman-draw">
+          <div class="the-draw">
+            <div class="the-stand">
+              <div class="the-hang"></div>
+              <div class="the-rope"></div>
+              <div class="the-man">
+                <div class="head"></div>
+                <div class="body"></div>
+                <div class="hands"></div>
+                <div class="legs"></div>
+                <div class="talk">Killed</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="letters"></div>
+      </div>
+      <div class="letters-guess"></div>
+    </div>
+
+    <!-- Satrt Audio -->
+    <audio src="Voices/yay-6120.mp3" id="good" preload="auto"></audio>
+    <audio
+      src="Voices/rpg-sword-attack-combo-22-388940.mp3"
+      id="killed"
+      preload="auto"
+    ></audio>
+
+    <audio
+      src="Voices/advertising-logo-199582.mp3"
+      preload="auto"
+      id="enter"
+    ></audio>
+    <audio src="Voices/wrong-38598.mp3" preload="auto" id="faild"></audio>
+    <audio src="Voices/violin-win-5-185128.mp3" preload="auto" id="win"></audio>
+
+    <script src="main.js"></script>
+  </body>
+</html>
